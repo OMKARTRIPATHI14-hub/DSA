@@ -1,0 +1,10 @@
+public class conditional{
+public static void main{string args[]) {
+
+int marks= 45
+if(marks>=45){
+system.out.println("the student is pass")
+}
+else{
+system.out.println("the student is fail")
+}
